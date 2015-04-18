@@ -1,0 +1,1 @@
+Planet Clock is a simple clock which shows hours, minutes and seconds only.
