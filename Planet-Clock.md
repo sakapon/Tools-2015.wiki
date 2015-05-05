@@ -8,5 +8,4 @@ Planet Clock is a simple clock which shows only hours, minutes and seconds.
 ![Sample](https://raw.githubusercontent.com/sakapon/Tools-2015/master/Images/PlanetClock/23-54-07.png)
 
 ### Setup
-[Download and install Planet Clock](https://sakapon.github.io/Tools/2015/PlanetClock/PlanetClock.application) by ClickOnce.
-
+[Download and install the app](https://sakapon.github.io/Tools/2015/PlanetClock/PlanetClock.application) by ClickOnce.
